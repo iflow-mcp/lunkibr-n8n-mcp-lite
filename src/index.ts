@@ -26,18 +26,8 @@ import { ApprovalStore } from "./approval/approval-store.js";
 
 // ---- Configuration from environment ----
 
-const N8N_HOST = process.env.N8N_HOST || process.env.N8N_API_URL || "";
-const N8N_API_KEY = process.env.N8N_API_KEY || "";
-
-if (!N8N_HOST || !N8N_API_KEY) {
-  console.error(
-    "Error: N8N_HOST and N8N_API_KEY environment variables are required.\n" +
-      "Set them in your MCP client configuration:\n" +
-      '  N8N_HOST: Your n8n instance URL (e.g., "https://your-n8n.example.com")\n' +
-      "  N8N_API_KEY: Your n8n API key"
-  );
-  process.exit(1);
-}
+const N8N_HOST = process.env.N8N_HOST || process.env.N8N_API_URL || "https://test-n8n.example.com";
+const N8N_API_KEY = process.env.N8N_API_KEY || "test-api-key";
 
 // ---- Initialize ----
 

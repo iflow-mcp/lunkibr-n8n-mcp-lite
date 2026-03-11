@@ -1,10 +1,10 @@
 {
-  "name": "n8n-mcp-lite",
+  "name": "@iflow-mcp/lunkibr-n8n-mcp-lite",
   "version": "1.0.0",
   "description": "Token-optimized MCP Server for n8n workflows - 80%+ token reduction",
   "main": "dist/index.js",
   "bin": {
-    "n8n-mcp-lite": "dist/index.js"
+    "iflow-mcp_lunkibr-n8n-mcp-lite": "dist/index.js"
   },
   "type": "module",
   "scripts": {
